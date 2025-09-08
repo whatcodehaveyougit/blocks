@@ -1,0 +1,188 @@
+/*!****************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[4].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[4].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[4].use[3]!./src/header-block/style.scss ***!
+  \****************************************************************************************************************************************************************************************************************************************************/
+/**
+ * The following styles get applied both on the front of your site
+ * and in the editor.
+ */
+.custom-header-block {
+  position: relative;
+  width: 100%;
+  height: 10vh;
+  min-height: 600px;
+  overflow: hidden;
+  background-color: red;
+}
+.custom-header-block .header-top {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 33.33%;
+  background-color: #f5f5f5;
+  z-index: 2;
+  display: flex;
+  align-items: flex-end;
+  padding: 0 20px 20px 0;
+}
+.custom-header-block .header-top .header-top-content .about-text {
+  color: #666;
+  font-family: "Arial", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  text-transform: lowercase;
+}
+.custom-header-block .header-main {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  left: 0;
+  height: 66.67%;
+  background: linear-gradient(-135deg, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.6) 100%);
+  background-image: radial-gradient(circle at 20% 50%, rgba(255, 255, 255, 0.1) 0%, transparent 50%), radial-gradient(circle at 80% 30%, rgba(255, 255, 255, 0.05) 0%, transparent 50%);
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.custom-header-block .header-main .header-nav {
+  width: 100%;
+  max-width: 1200px;
+  padding: 0 20px;
+}
+.custom-header-block .header-main .header-nav .main-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+.custom-header-block .header-main .header-nav .main-navigation .nav-link {
+  color: white;
+  text-decoration: none;
+  font-family: "Arial", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+  position: relative;
+}
+.custom-header-block .header-main .header-nav .main-navigation .nav-link:hover {
+  color: #ccc;
+  transform: translateY(-2px);
+}
+.custom-header-block .header-main .header-nav .main-navigation .nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  right: 0;
+  width: 0;
+  height: 2px;
+  background-color: white;
+  transition: width 0.3s ease;
+}
+.custom-header-block .header-main .header-nav .main-navigation .nav-link:hover::after {
+  width: 100%;
+}
+.custom-header-block .header-main .header-nav .main-navigation .logo-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 20px;
+}
+.custom-header-block .header-main .header-nav .main-navigation .logo-container .logo {
+  width: 120px;
+  height: 60px;
+  filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.3));
+}
+.custom-header-block .header-main .header-nav .main-navigation .logo-container .logo path {
+  stroke-dasharray: 1000;
+  stroke-dashoffset: 1000;
+  animation: draw 2s ease-in-out forwards;
+}
+.custom-header-block .header-main .header-nav .main-navigation .logo-container .logo text {
+  opacity: 0;
+  animation: fadeIn 1s ease-in-out 1s forwards;
+}
+@media (max-width: 1024px) {
+  .custom-header-block .header-main .header-nav .main-navigation {
+    gap: 30px;
+  }
+  .custom-header-block .header-main .header-nav .main-navigation .nav-link {
+    font-size: 13px;
+  }
+  .custom-header-block .header-main .header-nav .main-navigation .logo-container .logo {
+    width: 100px;
+    height: 50px;
+  }
+}
+@media (max-width: 768px) {
+  .custom-header-block .header-top {
+    height: 25%;
+    padding: 0 15px 15px 0;
+  }
+  .custom-header-block .header-top .header-top-content .about-text {
+    font-size: 14px;
+  }
+  .custom-header-block .header-main {
+    height: 75%;
+  }
+  .custom-header-block .header-main .header-nav {
+    padding: 0 15px;
+  }
+  .custom-header-block .header-main .header-nav .main-navigation {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+  .custom-header-block .header-main .header-nav .main-navigation .nav-link {
+    font-size: 12px;
+    padding: 8px 0;
+  }
+  .custom-header-block .header-main .header-nav .main-navigation .logo-container {
+    order: -1;
+    margin: 0 0 20px 0;
+  }
+  .custom-header-block .header-main .header-nav .main-navigation .logo-container .logo {
+    width: 80px;
+    height: 40px;
+  }
+}
+@media (max-width: 480px) {
+  .custom-header-block .header-top {
+    height: 20%;
+    padding: 0 10px 10px 0;
+  }
+  .custom-header-block .header-top .header-top-content .about-text {
+    font-size: 12px;
+  }
+  .custom-header-block .header-main {
+    height: 80%;
+  }
+  .custom-header-block .header-main .header-nav {
+    padding: 0 10px;
+  }
+  .custom-header-block .header-main .header-nav .main-navigation {
+    gap: 15px;
+  }
+  .custom-header-block .header-main .header-nav .main-navigation .nav-link {
+    font-size: 11px;
+    letter-spacing: 0.5px;
+  }
+  .custom-header-block .header-main .header-nav .main-navigation .logo-container .logo {
+    width: 60px;
+    height: 30px;
+  }
+}
+
+@keyframes draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}

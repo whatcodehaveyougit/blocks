@@ -1,0 +1,236 @@
+/**
+ * The following styles get applied both on the front of your site
+ * and in the editor.
+ */
+
+.custom-header-block {
+	position: relative;
+	width: 100%;
+	height: 10vh;
+	min-height: 600px;
+	overflow: hidden;
+	background-color: red;
+
+	.header-top {
+		position: absolute;
+		top: 0;
+		left: 0;
+		right: 0;
+		height: 33.33%;
+		background-color: #f5f5f5;
+		z-index: 2;
+		display: flex;
+		align-items: flex-end;
+		padding: 0 0 20px 20px;
+
+		.header-top-content {
+			.about-text {
+				color: #666;
+				font-family: 'Arial', sans-serif;
+				font-size: 16px;
+				font-weight: 400;
+				text-transform: lowercase;
+			}
+		}
+	}
+
+	.header-main {
+		position: absolute;
+		bottom: 0;
+		left: 0;
+		right: 0;
+		height: 66.67%;
+		background: linear-gradient(135deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.6) 100%);
+		background-image: 
+			radial-gradient(circle at 20% 50%, rgba(255,255,255,0.1) 0%, transparent 50%),
+			radial-gradient(circle at 80% 30%, rgba(255,255,255,0.05) 0%, transparent 50%);
+		z-index: 1;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+
+		.header-nav {
+			width: 100%;
+			max-width: 1200px;
+			padding: 0 20px;
+
+			.main-navigation {
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				gap: 40px;
+				flex-wrap: wrap;
+
+				.nav-link {
+					color: white;
+					text-decoration: none;
+					font-family: 'Arial', sans-serif;
+					font-size: 14px;
+					font-weight: 600;
+					letter-spacing: 1px;
+					text-transform: uppercase;
+					transition: all 0.3s ease;
+					position: relative;
+
+					&:hover {
+						color: #ccc;
+						transform: translateY(-2px);
+					}
+
+					&::after {
+						content: '';
+						position: absolute;
+						bottom: -5px;
+						left: 0;
+						width: 0;
+						height: 2px;
+						background-color: white;
+						transition: width 0.3s ease;
+					}
+
+					&:hover::after {
+						width: 100%;
+					}
+				}
+
+				.logo-container {
+					display: flex;
+					align-items: center;
+					justify-content: center;
+					margin: 0 20px;
+
+					.logo {
+						width: 120px;
+						height: 60px;
+						filter: drop-shadow(0 0 10px rgba(255,255,255,0.3));
+
+						path {
+							stroke-dasharray: 1000;
+							stroke-dashoffset: 1000;
+							animation: draw 2s ease-in-out forwards;
+						}
+
+						text {
+							opacity: 0;
+							animation: fadeIn 1s ease-in-out 1s forwards;
+						}
+					}
+				}
+			}
+		}
+	}
+
+	// Responsive Design
+	@media (max-width: 1024px) {
+		.header-main {
+			.header-nav {
+				.main-navigation {
+					gap: 30px;
+
+					.nav-link {
+						font-size: 13px;
+					}
+
+					.logo-container {
+						.logo {
+							width: 100px;
+							height: 50px;
+						}
+					}
+				}
+			}
+		}
+	}
+
+	@media (max-width: 768px) {
+		.header-top {
+			height: 25%;
+			padding: 0 0 15px 15px;
+
+			.header-top-content {
+				.about-text {
+					font-size: 14px;
+				}
+			}
+		}
+
+		.header-main {
+			height: 75%;
+
+			.header-nav {
+				padding: 0 15px;
+
+				.main-navigation {
+					flex-direction: column;
+					gap: 20px;
+					text-align: center;
+
+					.nav-link {
+						font-size: 12px;
+						padding: 8px 0;
+					}
+
+					.logo-container {
+						order: -1;
+						margin: 0 0 20px 0;
+
+						.logo {
+							width: 80px;
+							height: 40px;
+						}
+					}
+				}
+			}
+		}
+	}
+
+	@media (max-width: 480px) {
+		.header-top {
+			height: 20%;
+			padding: 0 0 10px 10px;
+
+			.header-top-content {
+				.about-text {
+					font-size: 12px;
+				}
+			}
+		}
+
+		.header-main {
+			height: 80%;
+
+			.header-nav {
+				padding: 0 10px;
+
+				.main-navigation {
+					gap: 15px;
+
+					.nav-link {
+						font-size: 11px;
+						letter-spacing: 0.5px;
+					}
+
+					.logo-container {
+						.logo {
+							width: 60px;
+							height: 30px;
+						}
+					}
+				}
+			}
+		}
+	}
+}
+
+// Animations
+@keyframes draw {
+	to {
+		stroke-dashoffset: 0;
+	}
+}
+
+@keyframes fadeIn {
+	to {
+		opacity: 1;
+	}
+}

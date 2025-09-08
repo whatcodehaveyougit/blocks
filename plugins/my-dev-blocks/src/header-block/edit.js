@@ -12,6 +12,8 @@ import { __ } from '@wordpress/i18n';
  * @see https://developer.wordpress.org/block-editor/reference-guides/packages/packages-block-editor/#useblockprops
  */
 import { useBlockProps } from '@wordpress/block-editor';
+import { HeaderContent } from './HeaderContent';
+import { useState } from '@wordpress/element';
 
 /**
  * Lets webpack process CSS, SASS or SCSS files referenced in JavaScript files.
@@ -25,14 +27,30 @@ import './editor.scss';
  * The edit function describes the structure of your block in the context of the
  * editor. This represents what the editor will render when the block is used.
  *
- * @see https://developer.wordpress.org/block-editor/reference-guides/block-api/block-edit-save/#edit
- *
  * @return {Element} Element to render.
  */
-export default function Edit(props) {
+export default function Edit() {
+	const blockProps = useBlockProps({
+		className: 'custom-header-block',
+	});
+
+	// Add a simple text control to trigger updates
+	const [version, setVersion] = useState('1.0');
+
 	return (
-		<p { ...useBlockProps() }>
-			<input type="text" value={ props.attributes.title } onChange={ ( e ) => props.setAttributes( { title: e.target.value } ) } />
-		</p>
+		<div {...blockProps}>
+			<div className="header-preview">
+				<HeaderContent />
+			</div>
+			<div style={{ padding: '10px', background: '#f0f0f0', margin: '10px 0' }}>
+				<label>Version: </label>
+				<input 
+					type="text" 
+					value={version} 
+					onChange={(e) => setVersion(e.target.value)}
+					style={{ width: '100px' }}
+				/>
+			</div>
+		</div>
 	);
 }

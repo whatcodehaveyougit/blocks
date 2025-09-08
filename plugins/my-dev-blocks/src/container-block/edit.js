@@ -31,7 +31,7 @@ import './editor.scss';
  */
 export default function Edit() {
 	const blockProps = useBlockProps({
-		className: 'wp-block-create-block-container-block',
+		className: 'custom-container-block',
 	});
 
 	return (

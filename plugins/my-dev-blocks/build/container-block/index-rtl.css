@@ -1,1 +1,28 @@
-.wp-block-create-block-container-block{border:2px dashed #ccc;min-height:50px;padding:20px;position:relative}.wp-block-create-block-container-block:hover{border-color:#007cba}.wp-block-create-block-container-block:before{background:#fff;color:#666;content:"Container Block";font-size:12px;font-weight:500;right:10px;padding:0 5px;position:absolute;top:-10px}
+/*!********************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[4].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[4].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[4].use[3]!./src/container-block/editor.scss ***!
+  \********************************************************************************************************************************************************************************************************************************************************/
+/**
+ * The following styles get applied inside the editor only.
+ *
+ * Replace them with your own styles or remove the file completely.
+ */
+.wp-custom-container-block {
+  border: 2px dashed #ccc;
+  padding: 20px;
+  min-height: 50px;
+  position: relative;
+}
+.wp-custom-container-block:hover {
+  border-color: #007cba;
+}
+.wp-custom-container-block::before {
+  content: "Container Block";
+  position: absolute;
+  top: -10px;
+  right: 10px;
+  background: #fff;
+  padding: 0 5px;
+  font-size: 12px;
+  color: #666;
+  font-weight: 500;
+}

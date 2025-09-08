@@ -15,10 +15,7 @@
 			"padding": true,
 			"margin": true
 		},
-		"color": {
-			"background": true,
-			"text": true
-		}
+		"customClassName": true
 	},
 	"textdomain": "my-dev-blocks",
 	"editorScript": "file:./index.js",

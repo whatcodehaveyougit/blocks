@@ -24,7 +24,7 @@ import { useBlockProps, InnerBlocks } from '@wordpress/block-editor';
  */
 export default function save() {
 	const blockProps = useBlockProps.save({
-		className: 'wp-block-create-block-container-block',
+		className: '',
 	});
 
 	return (

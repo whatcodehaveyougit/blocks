@@ -1,0 +1,110 @@
+/*!*****************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[4].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[4].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[4].use[3]!./src/header-block/editor.scss ***!
+  \*****************************************************************************************************************************************************************************************************************************************************/
+/**
+ * The following styles get applied only in the editor.
+ */
+.custom-header-block .header-preview {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  border: 2px dashed #ccc;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #f9f9f9;
+}
+.custom-header-block .header-preview .header-main {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 66.67%;
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.6) 100%);
+  background-image: radial-gradient(circle at 20% 50%, rgba(255, 255, 255, 0.1) 0%, transparent 50%), radial-gradient(circle at 80% 30%, rgba(255, 255, 255, 0.05) 0%, transparent 50%);
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.custom-header-block .header-preview .header-main .header-nav {
+  width: 100%;
+  max-width: 1200px;
+  padding: 0 20px;
+}
+.custom-header-block .header-preview .header-main .header-nav .main-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+.custom-header-block .header-preview .header-main .header-nav .main-navigation .nav-link {
+  color: white;
+  text-decoration: none;
+  font-family: "Arial", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+  position: relative;
+}
+.custom-header-block .header-preview .header-main .header-nav .main-navigation .nav-link:hover {
+  color: #ccc;
+}
+.custom-header-block .header-preview .header-main .header-nav .main-navigation .nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: white;
+  transition: width 0.3s ease;
+}
+.custom-header-block .header-preview .header-main .header-nav .main-navigation .nav-link:hover::after {
+  width: 100%;
+}
+.custom-header-block .header-preview .header-main .header-nav .main-navigation .logo-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 20px;
+}
+.custom-header-block .header-preview .header-main .header-nav .main-navigation .logo-container .logo {
+  width: 100px;
+  height: 50px;
+  filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.3));
+}
+.custom-header-block .header-preview .header-main .header-nav .main-navigation .logo-container .logo path {
+  stroke: white;
+  stroke-width: 2;
+  fill: none;
+}
+.custom-header-block .header-preview .header-main .header-nav .main-navigation .logo-container .logo text {
+  fill: white;
+  font-size: 20px;
+  font-weight: bold;
+}
+@media (max-width: 768px) {
+  .custom-header-block .header-preview {
+    height: 300px;
+  }
+  .custom-header-block .header-preview .header-main .header-nav .main-navigation {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .custom-header-block .header-preview .header-main .header-nav .main-navigation .nav-link {
+    font-size: 10px;
+  }
+  .custom-header-block .header-preview .header-main .header-nav .main-navigation .logo-container {
+    order: -1;
+    margin: 0 0 15px 0;
+  }
+  .custom-header-block .header-preview .header-main .header-nav .main-navigation .logo-container .logo {
+    width: 80px;
+    height: 40px;
+  }
+}
+
+/*# sourceMappingURL=index.css.map*/

@@ -23,10 +23,7 @@ return array(
 				'padding' => true,
 				'margin' => true
 			),
-			'color' => array(
-				'background' => true,
-				'text' => true
-			)
+			'customClassName' => true
 		),
 		'textdomain' => 'my-dev-blocks',
 		'editorScript' => 'file:./index.js',
@@ -55,32 +52,33 @@ return array(
 		'render' => 'file:./render.php',
 		'viewScript' => 'file:./view.js'
 	),
-	'second-block' => array(
+	'header-block' => array(
 		'$schema' => 'https://schemas.wp.org/trunk/block.json',
 		'apiVersion' => 3,
-		'name' => 'create-block/sigurd-block',
-		'version' => '0.1.0',
-		'title' => 'Another Block',
-		'category' => 'widgets',
-		'attributes' => array(
-			'title' => array(
-				'type' => 'string',
-				'default' => 'I am a title'
-			)
-		),
-		'icon' => 'smiley',
-		'description' => 'Another one.',
+		'name' => 'create-block/header-block',
+		'version' => '0.1.3',
+		'title' => 'Header Block',
+		'category' => 'layout',
+		'icon' => 'admin-site',
+		'description' => 'A responsive header block with hardcoded navigation items.',
 		'example' => array(
 			
 		),
 		'supports' => array(
-			'html' => false
+			'html' => false,
+			'align' => array(
+				'wide',
+				'full'
+			),
+			'spacing' => array(
+				'padding' => true,
+				'margin' => true
+			),
+			'customClassName' => true
 		),
-		'textdomain' => 'sigurd-block',
+		'textdomain' => 'my-dev-blocks',
 		'editorScript' => 'file:./index.js',
 		'editorStyle' => 'file:./index.css',
-		'style' => 'file:./style-index.css',
-		'render' => 'file:./render.php',
-		'viewScript' => 'file:./view.js'
+		'style' => 'file:./style-index.css'
 	)
 );
